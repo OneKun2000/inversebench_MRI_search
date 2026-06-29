@@ -1,0 +1,211 @@
+[setup] building dev env on cuda:0 ...
+/media/ssd0/kun/git_repo/InverseBench/.venv/lib/python3.10/site-packages/torch/utils/data/_utils/collate.py:288: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  return collate([torch.as_tensor(b) for b in batch], collate_fn_map=collate_fn_map)
+[setup] 6 dev slices ready.
+[baseline] trivial adjoint: 26.418 dB  ssim=0.7114
+[step   0] score= 0.000 ssim=0.0000 n_ok=0 | best=26.418@-1 | 85s
+[step   1] score= 0.000 ssim=0.0000 n_ok=0 | best=26.418@-1 | 53s
+[step   2] score= 0.000 ssim=0.0000 n_ok=0 | best=26.418@-1 | 96s
+[step   3] score=26.584 ssim=0.6809 n_ok=6 | best=26.584@3 | 60s
+[step   4] score=29.967 ssim=0.7104 n_ok=6 | best=29.967@4 | 70s
+[step   5] score= 3.518 ssim=0.2225 n_ok=6 | best=29.967@4 | 96s
+[step   6] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 33s
+<string>:46: RuntimeWarning: divide by zero encountered in log10
+[step   7] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 102s
+[step   8] score=18.739 ssim=0.5883 n_ok=6 | best=29.967@4 | 65s
+[step   9] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 70s
+[step  10] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 54s
+[step  11] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 76s
+<string>:24: RuntimeWarning: divide by zero encountered in log10
+[step  12] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 43s
+<string>:29: RuntimeWarning: divide by zero encountered in log10
+[step  13] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 85s
+[step  14] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 36s
+[step  15] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 58s
+[step  16] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 59s
+<string>:21: RuntimeWarning: divide by zero encountered in log10
+[step  17] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 105s
+[step  18] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 58s
+[step  19] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 86s
+[step  20] score=22.780 ssim=0.6018 n_ok=6 | best=29.967@4 | 73s
+[step  21] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 78s
+[step  22] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 42s
+[step  23] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 82s
+[step  24] score=25.396 ssim=0.6078 n_ok=6 | best=29.967@4 | 77s
+[step  25] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 78s
+[step  26] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 30s
+[step  27] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 49s
+[step  28] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 86s
+[step  29] score=29.525 ssim=0.7458 n_ok=6 | best=29.967@4 | 50s
+[step  30] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 106s
+[step  31] score=26.426 ssim=0.7116 n_ok=6 | best=29.967@4 | 95s
+[step  32] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 73s
+[step  33] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 44s
+[step  34] score=13.619 ssim=0.4343 n_ok=6 | best=29.967@4 | 76s
+[step  35] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 47s
+[step  36] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 63s
+[step  37] score=22.575 ssim=0.5719 n_ok=6 | best=29.967@4 | 58s
+[step  38] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 58s
+[step  39] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 63s
+[step  40] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 57s
+[step  41] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 59s
+[step  42] score=13.630 ssim=0.2109 n_ok=6 | best=29.967@4 | 57s
+[step  43] score=21.713 ssim=0.5119 n_ok=6 | best=29.967@4 | 70s
+[step  44] score= 3.684 ssim=0.2420 n_ok=6 | best=29.967@4 | 113s
+[step  45] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 71s
+[step  46] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 72s
+[step  47] score= 8.195 ssim=0.1594 n_ok=6 | best=29.967@4 | 69s
+[step  48] score=15.018 ssim=0.3559 n_ok=6 | best=29.967@4 | 56s
+[step  49] score=26.312 ssim=0.7093 n_ok=6 | best=29.967@4 | 60s
+[step  50] score=22.654 ssim=0.5719 n_ok=6 | best=29.967@4 | 54s
+[step  51] score=25.634 ssim=0.7310 n_ok=6 | best=29.967@4 | 83s
+[step  52] score= 2.772 ssim=0.2253 n_ok=6 | best=29.967@4 | 65s
+[step  53] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 96s
+[step  54] score=28.552 ssim=0.6860 n_ok=6 | best=29.967@4 | 98s
+[step  55] score=22.855 ssim=0.5772 n_ok=6 | best=29.967@4 | 74s
+[step  56] score=24.299 ssim=0.6234 n_ok=6 | best=29.967@4 | 78s
+[step  57] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 104s
+[step  58] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 81s
+[step  59] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 95s
+[step  60] score=13.280 ssim=0.1701 n_ok=6 | best=29.967@4 | 76s
+[step  61] score=12.991 ssim=0.2452 n_ok=6 | best=29.967@4 | 89s
+[step  62] score= 2.729 ssim=0.2473 n_ok=6 | best=29.967@4 | 56s
+[step  63] score=23.537 ssim=0.6997 n_ok=6 | best=29.967@4 | 59s
+[step  64] score=19.674 ssim=0.6225 n_ok=6 | best=29.967@4 | 74s
+[step  65] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 36s
+[step  66] score=18.258 ssim=0.5699 n_ok=6 | best=29.967@4 | 98s
+[step  67] score=18.206 ssim=0.5677 n_ok=6 | best=29.967@4 | 161s
+[step  68] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 98s
+[step  69] score= 2.771 ssim=0.2257 n_ok=6 | best=29.967@4 | 57s
+[step  70] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 39s
+[step  71] score= 2.734 ssim=0.2446 n_ok=6 | best=29.967@4 | 125s
+[step  72] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 63s
+[step  73] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 120s
+[step  74] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 149s
+[step  75] score= 2.736 ssim=0.2441 n_ok=6 | best=29.967@4 | 68s
+[step  76] score=16.273 ssim=0.4621 n_ok=6 | best=29.967@4 | 82s
+[step  77] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 98s
+[step  78] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 74s
+[step  79] score= 2.731 ssim=0.2461 n_ok=6 | best=29.967@4 | 110s
+[step  80] score= 2.732 ssim=0.2455 n_ok=6 | best=29.967@4 | 88s
+[step  81] score= 2.701 ssim=0.2756 n_ok=6 | best=29.967@4 | 92s
+[step  82] score= 2.993 ssim=0.2893 n_ok=6 | best=29.967@4 | 98s
+[step  83] score=22.793 ssim=0.4213 n_ok=6 | best=29.967@4 | 114s
+[step  84] score=26.817 ssim=0.6805 n_ok=6 | best=29.967@4 | 94s
+[step  85] score=12.935 ssim=0.4442 n_ok=6 | best=29.967@4 | 96s
+[step  86] score= 0.000 ssim=0.0000 n_ok=0 | best=29.967@4 | 115s
+[step  87] score= 2.725 ssim=0.2579 n_ok=6 | best=29.967@4 | 58s
+[step  88] score=30.480 ssim=0.8232 n_ok=6 | best=30.480@88 | 103s
+[step  89] score=15.359 ssim=0.3979 n_ok=6 | best=30.480@88 | 81s
+[step  90] score= 0.000 ssim=0.0000 n_ok=0 | best=30.480@88 | 71s
+[step  91] score=24.914 ssim=0.7153 n_ok=6 | best=30.480@88 | 103s
+[step  92] score=15.760 ssim=0.4875 n_ok=6 | best=30.480@88 | 70s
+[step  93] score=19.306 ssim=0.6335 n_ok=6 | best=30.480@88 | 101s
+[step  94] score=30.722 ssim=0.8257 n_ok=6 | best=30.722@94 | 92s
+[step  95] score=25.292 ssim=0.6039 n_ok=6 | best=30.722@94 | 73s
+[step  96] score=26.390 ssim=0.7298 n_ok=6 | best=30.722@94 | 100s
+[step  97] score=24.209 ssim=0.6281 n_ok=6 | best=30.722@94 | 82s
+[step  98] score=20.527 ssim=0.5707 n_ok=6 | best=30.722@94 | 102s
+[step  99] score= 8.229 ssim=0.1555 n_ok=6 | best=30.722@94 | 81s
+[step 100] score=16.667 ssim=0.4845 n_ok=6 | best=30.722@94 | 99s
+[step 101] score=25.613 ssim=0.6140 n_ok=6 | best=30.722@94 | 75s
+[step 102] score=12.611 ssim=0.3067 n_ok=6 | best=30.722@94 | 103s
+[step 103] score= 3.959 ssim=0.3029 n_ok=6 | best=30.722@94 | 96s
+[step 104] score=27.318 ssim=0.6726 n_ok=6 | best=30.722@94 | 100s
+[step 105] score= 0.000 ssim=0.0000 n_ok=0 | best=30.722@94 | 73s
+[step 106] score=13.694 ssim=0.4473 n_ok=6 | best=30.722@94 | 78s
+[step 107] score= 0.000 ssim=0.0000 n_ok=0 | best=30.722@94 | 69s
+[step 108] score=27.019 ssim=0.6750 n_ok=6 | best=30.722@94 | 89s
+[step 109] score= 0.000 ssim=0.0000 n_ok=0 | best=30.722@94 | 88s
+[step 110] score=21.114 ssim=0.5974 n_ok=6 | best=30.722@94 | 81s
+[step 111] score= 0.000 ssim=0.0000 n_ok=0 | best=30.722@94 | 93s
+[step 112] score=20.288 ssim=0.6505 n_ok=6 | best=30.722@94 | 111s
+[step 113] score=31.087 ssim=0.8312 n_ok=6 | best=31.087@113 | 87s
+[step 114] score=24.771 ssim=0.6550 n_ok=6 | best=31.087@113 | 73s
+[step 115] score= 2.718 ssim=0.2568 n_ok=6 | best=31.087@113 | 68s
+[step 116] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 68s
+[step 117] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 68s
+[step 118] score=15.038 ssim=0.3577 n_ok=6 | best=31.087@113 | 58s
+[step 119] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 91s
+[step 120] score=27.683 ssim=0.7650 n_ok=6 | best=31.087@113 | 55s
+[step 121] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 71s
+[step 122] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 100s
+[step 123] score=24.327 ssim=0.5865 n_ok=6 | best=31.087@113 | 64s
+[step 124] score= 2.720 ssim=0.2559 n_ok=6 | best=31.087@113 | 76s
+[step 125] score=30.050 ssim=0.7908 n_ok=6 | best=31.087@113 | 105s
+[step 126] score=22.756 ssim=0.4746 n_ok=6 | best=31.087@113 | 81s
+[step 127] score=27.058 ssim=0.6476 n_ok=6 | best=31.087@113 | 56s
+[step 128] score=15.008 ssim=0.3550 n_ok=6 | best=31.087@113 | 49s
+[step 129] score=25.426 ssim=0.6913 n_ok=6 | best=31.087@113 | 74s
+[step 130] score=13.280 ssim=0.1701 n_ok=6 | best=31.087@113 | 83s
+[step 131] score= 2.825 ssim=0.2628 n_ok=6 | best=31.087@113 | 85s
+[step 132] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 75s
+[step 133] score=21.150 ssim=0.6602 n_ok=6 | best=31.087@113 | 92s
+[step 134] score=25.728 ssim=0.6497 n_ok=6 | best=31.087@113 | 102s
+[step 135] score=11.159 ssim=0.3589 n_ok=6 | best=31.087@113 | 101s
+[step 136] score=27.373 ssim=0.7453 n_ok=6 | best=31.087@113 | 117s
+[step 137] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 95s
+[step 138] score=25.450 ssim=0.6603 n_ok=6 | best=31.087@113 | 82s
+[step 139] score=24.750 ssim=0.5467 n_ok=6 | best=31.087@113 | 87s
+[step 140] score= 2.737 ssim=0.2424 n_ok=6 | best=31.087@113 | 69s
+[step 141] score=28.859 ssim=0.7323 n_ok=6 | best=31.087@113 | 66s
+[step 142] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 78s
+[step 143] score=23.821 ssim=0.6279 n_ok=6 | best=31.087@113 | 78s
+[step 144] score=25.126 ssim=0.6285 n_ok=6 | best=31.087@113 | 79s
+[step 145] score=27.600 ssim=0.7582 n_ok=6 | best=31.087@113 | 88s
+[step 146] score=27.321 ssim=0.7422 n_ok=6 | best=31.087@113 | 40s
+[step 147] score=25.052 ssim=0.6271 n_ok=6 | best=31.087@113 | 101s
+[step 148] score=25.806 ssim=0.6842 n_ok=6 | best=31.087@113 | 70s
+[step 149] score=27.775 ssim=0.7307 n_ok=6 | best=31.087@113 | 126s
+[step 150] score=24.914 ssim=0.7153 n_ok=6 | best=31.087@113 | 128s
+[step 151] score=22.320 ssim=0.6068 n_ok=6 | best=31.087@113 | 78s
+[step 152] score=22.704 ssim=0.6369 n_ok=6 | best=31.087@113 | 46s
+[step 153] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 103s
+[step 154] score=12.380 ssim=0.4122 n_ok=6 | best=31.087@113 | 82s
+[step 155] score=23.836 ssim=0.6671 n_ok=6 | best=31.087@113 | 65s
+[step 156] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 92s
+[step 157] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 72s
+[step 158] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 106s
+[step 159] score=29.345 ssim=0.8022 n_ok=6 | best=31.087@113 | 95s
+[step 160] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 106s
+[step 161] score=20.832 ssim=0.6994 n_ok=6 | best=31.087@113 | 102s
+[step 162] score=23.498 ssim=0.5989 n_ok=6 | best=31.087@113 | 104s
+[step 163] score=25.003 ssim=0.6563 n_ok=6 | best=31.087@113 | 86s
+[step 164] score=16.909 ssim=0.5305 n_ok=6 | best=31.087@113 | 87s
+[step 165] score= 2.718 ssim=0.2579 n_ok=6 | best=31.087@113 | 115s
+[step 166] score= 4.445 ssim=0.1547 n_ok=6 | best=31.087@113 | 80s
+[step 167] score= 2.737 ssim=0.2436 n_ok=6 | best=31.087@113 | 74s
+[step 168] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 102s
+[step 169] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 53s
+[step 170] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 52s
+[step 171] score=24.853 ssim=0.6407 n_ok=6 | best=31.087@113 | 80s
+[step 172] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 70s
+[step 173] score= 2.708 ssim=0.2695 n_ok=6 | best=31.087@113 | 144s
+[step 174] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 60s
+[step 175] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 80s
+[step 176] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 74s
+[step 177] score= 7.635 ssim=0.1455 n_ok=6 | best=31.087@113 | 89s
+[step 178] score= 5.399 ssim=0.1871 n_ok=6 | best=31.087@113 | 128s
+[step 179] score=29.889 ssim=0.7086 n_ok=6 | best=31.087@113 | 80s
+[step 180] score= 2.789 ssim=0.2572 n_ok=6 | best=31.087@113 | 105s
+[step 181] score= 2.701 ssim=0.2756 n_ok=6 | best=31.087@113 | 142s
+[step 182] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 94s
+[step 183] score=23.023 ssim=0.5878 n_ok=6 | best=31.087@113 | 98s
+[step 184] score=28.937 ssim=0.7920 n_ok=6 | best=31.087@113 | 67s
+[step 185] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 82s
+[step 186] score=30.301 ssim=0.8046 n_ok=6 | best=31.087@113 | 133s
+[step 187] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 68s
+[step 188] score=28.672 ssim=0.7777 n_ok=6 | best=31.087@113 | 65s
+[step 189] score=28.832 ssim=0.7725 n_ok=6 | best=31.087@113 | 90s
+[step 190] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 80s
+[step 191] score=28.350 ssim=0.7638 n_ok=6 | best=31.087@113 | 158s
+[step 192] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 80s
+[step 193] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 87s
+[step 194] score=27.681 ssim=0.6783 n_ok=6 | best=31.087@113 | 147s
+[step 195] score=28.863 ssim=0.7749 n_ok=6 | best=31.087@113 | 100s
+[step 196] score=27.995 ssim=0.7169 n_ok=6 | best=31.087@113 | 93s
+[step 197] score=17.022 ssim=0.3955 n_ok=6 | best=31.087@113 | 112s
+[step 198] score=28.598 ssim=0.7686 n_ok=6 | best=31.087@113 | 100s
+[step 199] score= 0.000 ssim=0.0000 n_ok=0 | best=31.087@113 | 114s
+
+[search done] best=31.087 dB @ step 113 (trivial 26.418) in 275.7 min

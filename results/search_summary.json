@@ -1,0 +1,11 @@
+{
+  "steps": 200,
+  "agent": "funsearch",
+  "model": "deepseek/deepseek-v4-flash",
+  "trivial_baseline": 26.41792743707154,
+  "best_score": 31.08690343539286,
+  "best_step": 113,
+  "best_ssim": 0.8311764119897959,
+  "total_minutes": 275.7,
+  "n_improving": 30
+}
